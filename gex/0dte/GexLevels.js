@@ -1,17 +1,17 @@
 // GexLevels.js — paste into Tradovate Code Explorer (File > New)
-// Auto-generated 2026-12-03 11:29 UTC. Add to chart with "Overlay on price pane".
+// Auto-generated 2026-12-03 13:50 UTC. Add to chart with "Overlay on price pane".
 const predef = require("./tools/predef");
 
 class GexLevels {
     map() {
         return {
-            callWall: 27581.57,
-            gammaFlip: 27448.54,
-            putWall: 27211.07,
-            gxPOC: 27375.74,
-            mag0: 27416.91,
-            mag1: 27458.07,
-            mag2: 27499.24,
+            callWall: 27562.49,
+            gammaFlip: 27440.53,
+            putWall: 26739.73,
+            gxPOC: 27356.80,
+            mag0: 27192.25,
+            mag1: 27397.94,
+            mag2: 27439.08,
         };
     }
 }
