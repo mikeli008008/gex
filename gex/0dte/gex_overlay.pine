@@ -2,21 +2,21 @@
 indicator("GEX Levels (NQ) — auto-emit", overlay=true, max_lines_count=40, max_labels_count=40)
 G = "GEX levels — regenerated pre-market by gex_nq.py"
 
-callWall = input.float(27377.47, "Call Wall", group=G, inline="callWall")
-gammaFlip = input.float(26973.23, "Gamma Flip", group=G, inline="gammaFlip")
-putWall = input.float(25945.42, "Put Wall", group=G, inline="putWall")
+callWall = input.float(26647.08, "Call Wall", group=G, inline="callWall")
+gammaFlip = input.float(26229.35, "Gamma Flip", group=G, inline="gammaFlip")
+putWall = input.float(26398.43, "Put Wall", group=G, inline="putWall")
 showGxVA = input.bool(true, "Show GX POC/VAH/VAL", group=G)
-gxPOC = input.float(25945.42, "GX POC", group=G, inline="gxPOC")
-gxVAH = input.float(26547.37, "GX VAH", group=G, inline="gxVAH")
-gxVAL = input.float(25343.47, "GX VAL", group=G, inline="gxVAL")
-mag0 = input.float(26745.68, "Mag 635", group="Magnets", inline="mag0")
-mag1 = input.float(26535.09, "Mag 630", group="Magnets", inline="mag1")
-mag2 = input.float(26113.90, "Mag 620", group="Magnets", inline="mag2")
+gxPOC = input.float(26522.76, "GX POC", group=G, inline="gxPOC")
+gxVAH = input.float(27143.21, "GX VAH", group=G, inline="gxVAH")
+gxVAL = input.float(25902.30, "GX VAL", group=G, inline="gxVAL")
+mag0 = input.float(26481.32, "Mag 639", group="Magnets", inline="mag0")
+mag1 = input.float(26439.87, "Mag 638", group="Magnets", inline="mag1")
+mag2 = input.float(26729.97, "Mag 645", group="Magnets", inline="mag2")
 nMag = 3
 
-regimeTxt = "Negative γ (trend)"
-negGamma = true
-asof = "2026-12-16 05:13 UTC"
+regimeTxt = "Positive γ (mean-revert)"
+negGamma = false
+asof = "2026-12-16 19:25 UTC"
 
 f_ray(_p, _col, _txt, _style) =>
     var line ln = na
