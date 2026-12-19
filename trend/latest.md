@@ -1,29 +1,29 @@
-# Trend signals — as of 2026-12-11 close
-_Generated 2026-12-12 11:53 UTC. Trade at the next session; hold until next Friday's run._
+# Trend signals — as of 2026-12-18 close
+_Generated 2026-12-19 01:26 UTC. Trade at the next session; hold until next Friday's run._
 
-**Account:** $300,000 · **Trend book target vol:** 11.9%/yr (NQ trailing vol 23.7%) · **Risk per market:** ~$494/day
+**Account:** $300,000 · **Trend book target vol:** 12.1%/yr (NQ trailing vol 24.2%) · **Risk per market:** ~$500/day
 
 ## Core: NQ long
-1x notional = $300,000 → **6 MNQ** (= 0.57 NQ) at 26,322.50
+1x notional = $300,000 → **5 MNQ** (= 0.53 NQ) at 28,126.00
 
 ## Trend book
 | | Market | Signal | 12m % | Target (full) | Full contracts | Micro contracts |
 |---|---|---|---|---|---|---|
-| | ES S&P 500 | LONG | +2.6 | 0.10 | 0 | +1 MES |
-| | ZB 30Y T-Bond | SHORT | -6.5 | 0.74 | -1 ZB | — |
-| | ZN 10Y T-Note | SHORT | -4.9 | 1.33 | -1 ZN | — |
-| | 6A Australian $ | SHORT | -2.2 | 1.53 | -2 6A | -15 M6A |
-| | 6E Euro FX | SHORT | -7.7 | 0.96 | -1 6E | -10 M6E |
-| | 6J Japanese Yen | SHORT | -3.2 | 1.55 | -2 6J | — |
-| | CL Crude Oil | LONG | +32.1 | 0.19 | 0 | +2 MCL |
-| | HO Heating Oil | LONG | +41.6 | 0.10 | 0 | — ⚠️ too small |
-| | NG Natural Gas | SHORT | -13.6 | 0.41 | 0 | — ⚠️ too small |
-| | GC Gold | SHORT | -11.4 | 0.08 | 0 | -1 MGC |
-| | HG Copper | LONG | +2.2 | 0.19 | 0 | +2 MHG |
-| | SI Silver | SHORT | -28.3 | 0.06 | 0 | +0 SIL ⚠️ too small |
-| 🔁 | ZC Corn | SHORT | -1.7 | 1.71 | -2 ZC | — |
-| | ZS Soybeans | LONG | +15.9 | 0.83 | +1 ZS | — |
-| | ZW Wheat | LONG | +0.7 | 1.11 | +1 ZW | — |
+| | ES S&P 500 | LONG | +9.6 | 0.09 | 0 | +1 MES |
+| | ZB 30Y T-Bond | SHORT | -8.1 | 0.75 | -1 ZB | — |
+| | ZN 10Y T-Note | SHORT | -5.7 | 1.39 | -1 ZN | — |
+| | 6A Australian $ | SHORT | -2.3 | 1.43 | -1 6A | -14 M6A |
+| | 6E Euro FX | SHORT | -9.0 | 0.90 | -1 6E | -9 M6E |
+| | 6J Japanese Yen | SHORT | -3.4 | 1.60 | -2 6J | — |
+| | CL Crude Oil | LONG | +44.9 | 0.20 | 0 | +2 MCL |
+| | HO Heating Oil | LONG | +56.0 | 0.11 | 0 | — ⚠️ too small |
+| | NG Natural Gas | SHORT | -11.3 | 0.40 | 0 | — ⚠️ too small |
+| | GC Gold | SHORT | -16.0 | 0.08 | 0 | -1 MGC |
+| | HG Copper | LONG | +1.9 | 0.19 | 0 | +2 MHG |
+| | SI Silver | SHORT | -34.9 | 0.07 | 0 | +0 SIL ⚠️ too small |
+| 🔁 | ZC Corn | LONG | +0.3 | 1.56 | +2 ZC | — |
+| | ZS Soybeans | LONG | +20.0 | 0.84 | +1 ZS | — |
+| | ZW Wheat | LONG | +9.0 | 0.93 | +1 ZW | — |
 
 **Signal flips since last run:** ZC
 
