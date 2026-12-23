@@ -1,0 +1,36 @@
+name: IV Walls (after the close)
+
+on:
+  schedule:
+    - cron: '37 21 * * 1-5'     # 16:37 ET (EST) / 17:37 ET (EDT). A late start is fine: closing quotes stay up overnight
+  workflow_dispatch:
+  pull_request:                 # live test only, commits nothing
+    paths: ['iv_walls.py', '.github/workflows/iv_walls.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  walls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build IV walls
+        run: python iv_walls.py --outdir gex
+      - name: Commit levels
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name  "gex-bot"
+          git config user.email "gex-bot@users.noreply.github.com"
+          git add gex/
+          git diff --cached --quiet && exit 0
+          git commit -m "IV walls $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
