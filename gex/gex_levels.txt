@@ -1,18 +1,18 @@
 ==============================================
  NQ GEX LEVELS  —  draw as horizontal lines
  Regime : Positive γ (mean-revert)
- As of  : 2026-12-23 18:11 UTC
- NQ spot: 28007.25
- Net GEX: +2.05 $B/1%
+ As of  : 2026-12-24 16:27 UTC
+ NQ spot: 28373.50
+ Net GEX: +3.53 $B/1%
 ==============================================
-   28541.23   GX VAH   (gray)
-   28274.82   Call Wall  (red)
-   28274.82   GX POC   (orange)
-   28066.92   Mag 675 (aqua)
-   28008.41   GX VAL   (gray)
-   27859.02   Mag 670 (aqua)
-   27759.20   Gamma Flip (yellow)
-   27651.11   Put Wall   (green)
-   27443.21   Mag 660 (aqua)
+   29083.13   Mag 700 (aqua)
+   28667.66   Mag 690 (aqua)
+   28406.79   GX VAH   (gray)
+   28252.18   Call Wall  (red)
+   28252.18   GX POC   (orange)
+   28097.57   GX VAL   (gray)
+   27851.55   Gamma Flip (yellow)
+   27836.71   Mag 670 (aqua)
+   27421.24   Put Wall   (green)
 ==============================================
  Tradovate: right-click chart > Horizontal Line, type each price.
