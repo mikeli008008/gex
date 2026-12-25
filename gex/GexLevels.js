@@ -1,5 +1,5 @@
 // GexLevels.js — paste into Tradovate Code Explorer (File > New)
-// Auto-generated 2026-12-25 16:31 UTC. Add to chart with "Overlay on price pane".
+// Auto-generated 2026-12-25 17:55 UTC. Add to chart with "Overlay on price pane".
 const predef = require("./tools/predef");
 
 class GexLevels {

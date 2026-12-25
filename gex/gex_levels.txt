@@ -1,7 +1,7 @@
 ==============================================
  NQ GEX LEVELS  —  draw as horizontal lines
  Regime : Positive γ (mean-revert)
- As of  : 2026-12-25 16:31 UTC
+ As of  : 2026-12-25 17:55 UTC
  NQ spot: 28272.50
  Net GEX: +3.00 $B/1%
 ==============================================
